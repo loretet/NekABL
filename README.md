@@ -38,7 +38,7 @@ METHODS.md            what every function computes, formulas, assumptions
 ## Install
 
 ```bash
-cd nekabl
+cd NekABL
 pip install -e .            # dependencies: numpy, xarray, pandas, matplotlib
 ```
 
