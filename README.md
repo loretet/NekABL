@@ -1,4 +1,4 @@
-# nekabl
+# NekABL
 
 Exploratory analysis of **atmospheric boundary layer (ABL) LES** run with
 [Neko](https://github.com/ExtremeFLOW/neko) and Nek5000. `z` is always the
